@@ -1,0 +1,42 @@
+﻿@model Model.WorkStage
+
+@{
+    ViewBag.Title = "Create Stage";
+}
+@Html.ActionLink("Back", "ManageJobs", "Job", null, new { @class = "btn btn-danger", @style = "display:block;" })
+<br />
+<h2>Create Stage</h2>
+<br />
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(Model => Model.DashID)
+    <div class="form-horizontal">
+        <div class="form-group">
+            @Html.LabelFor(model => model.DashID, htmlAttributes: new { @class = "control-label col" })
+            <div class="col">
+                @Html.EditorFor(model => model.DashID, new { htmlAttributes = new { @class = "form-control disabled", @disabled = "disabled" } })
+            </div>
+        </div>
+        <br />
+        <div class="form-group">
+            @Html.LabelFor(model => model.StageName, htmlAttributes: new { @class = "control-label col" })
+            <div class="col">
+                @Html.EditorFor(model => model.StageName, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+        </div>
+        <br />
+        <div class="form-group">
+            @Html.LabelFor(model => model.Description, htmlAttributes: new { @class = "control-label col" })
+            <div class="col">
+                @Html.EditorFor(model => model.Description, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+        </div>
+        <br />
+        <div class="form-group">
+            <div class="col">
+                <input type="submit" value="Create" class="btn btn-success" style="display:block; width:100%;" />
+            </div>
+        </div>
+    </div>
+}

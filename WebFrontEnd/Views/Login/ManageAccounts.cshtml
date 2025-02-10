@@ -1,0 +1,50 @@
+﻿@model IEnumerable<Model.Login>
+
+@{
+    ViewBag.Title = "Manage Accounts";
+}
+@Html.ActionLink("Back", "Index", "Home", null, new { @class = "btn btn-danger", @style = "display:block;" })
+<br />
+<h2>Manage Accounts</h2>
+<br />
+<p>
+    @Html.ActionLink("Create New Account", "CreateAccount", "Login", null, new { @class = "btn btn-dark" })
+</p>
+<table class="table table-striped">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.UserID)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Username)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.FullName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.AccessName)
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.UserID)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Username)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FullName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AccessName)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "EditAccount", new { userId = item.UserID })
+            </td>
+        </tr>
+    }
+</table>

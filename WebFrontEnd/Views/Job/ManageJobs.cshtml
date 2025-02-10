@@ -1,0 +1,267 @@
+﻿@model Tuple<List<Model.Job>, List<Model.Dash>, List<Model.WorkStage>>
+
+@{
+    ViewBag.Title = "Manage Jobs";
+}
+@Html.ActionLink("Back", "Index", "Home", null, new { @class = "btn btn-danger", @style = "display:block;" })
+<br />
+<h2>Manage Jobs</h2>
+<br />
+<p>
+    @Html.ActionLink("Create New Job", "CreateJob", null, new { @class = "btn btn-dark" })
+</p>
+<br />
+@if (Model.Item1.Count > 0)
+{
+    <table class="table table-striped">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Item1.First().JobName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Item1.First().ClientName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Item1.First().CreationDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Item1.First().StatusID)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Item1.First().HoldReason)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Item1.First().HoldDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Item1.First().CompletionDate)
+            </th>
+            <th></th>
+        </tr>
+
+        @foreach (var job in Model.Item1)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => job.JobName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => job.ClientName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => job.CreationDate)
+                </td>
+                @if (job.StatusID == 1)
+                {
+                    <td>Pending.</td>
+                }
+                else if (job.StatusID == 2)
+                {
+                    <td>Active.</td>
+                }
+                else if (job.StatusID == 3)
+                {
+                    <td>On Hold.</td>
+                }
+                else if (job.StatusID == 4)
+                {
+                    <td>Completed.</td>
+                }
+                else
+                {
+                    <td>Undefined.</td>
+                }
+                <td>
+                    @Html.DisplayFor(modelItem => job.HoldReason)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => job.HoldDate)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => job.CompletionDate)
+                </td>
+                <td>
+                    @Html.ActionLink("Edit", "UpdateJob", "Job", new { jobID = job.JobID }, null)
+                    @if (job.StatusID == 3)
+                    {
+                        @Html.ActionLink("Release Job", "ReleaseJob", "Job", new { jobID = job.JobID }, null)
+                    }
+                    else
+                    {
+                        @Html.ActionLink("Hold Job", "HoldJob", "Job", new { jobID = job.JobID }, null)
+                    }
+                </td>
+            </tr>
+            <tr>
+                <td colspan="8">
+                    <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#dashes-@job.JobID">
+                        <span class="show-text">Show Dashes</span>
+                        <span class="hide-text d-none">Hide Dashes</span>
+                    </button>
+                    <div class="collapse" id="dashes-@job.JobID">
+                        @if (Model.Item2.Any(d => d.JobID == job.JobID))
+                        {
+                            <table class="table table-light table-sm">
+                                <thead>
+                                    <tr>
+                                        <th>Dash Name</th>
+                                        <th>Description</th>
+                                        <th>Creation Date</th>
+                                        <th>Status</th>
+                                        <th>Hold Reason</th>
+                                        <th>Hold Date</th>
+                                        <th>Completion Date</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var dash in Model.Item2.Where(d => d.JobID == job.JobID))
+                                    {
+                                        <tr>
+                                            <td>@dash.DashName</td>
+                                            <td>@dash.Description</td>
+                                            <td>@dash.CreationDate</td>
+                                            @if (dash.StatusID == 1)
+                                            {
+                                                <td>Pending.</td>
+                                            }
+                                            else if (dash.StatusID == 2)
+                                            {
+                                                <td>Active.</td>
+                                            }
+                                            else if (dash.StatusID == 3)
+                                            {
+                                                <td>On Hold.</td>
+                                            }
+                                            else if (dash.StatusID == 4)
+                                            {
+                                                <td>Completed.</td>
+                                            }
+                                            else
+                                            {
+                                                <td>Undefined.</td>
+                                            }
+                                            <td>@dash.HoldReason</td>
+                                            <td>@dash.HoldDate</td>
+                                            <td>@dash.CompletionDate</td>
+                                            <td>
+                                                @Html.ActionLink("Edit", "UpdateDash", "Dash", new { dashID = dash.DashID }, null)
+                                                @if (dash.StatusID == 3)
+                                                {
+                                                    @Html.ActionLink("Release Dash", "ReleaseDash", "Dash", new { jobID = dash.JobID, dashID = dash.DashID }, null)
+                                                }
+                                                else
+                                                {
+                                                    @Html.ActionLink("Hold Dash", "HoldDash", "Dash", new { jobID = dash.JobID, dashID = dash.DashID }, null)
+                                                }
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="8">
+                                                <div class="pl-4">
+                                                    <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#stages-@dash.DashID">
+                                                        <span class="show-text">Show Stages</span>
+                                                        <span class="hide-text d-none">Hide Stages</span>
+                                                    </button>
+                                                    <div class="collapse" id="stages-@dash.DashID">
+                                                        @if (Model.Item3.Any(s => s.DashID == dash.DashID))
+                                                        {
+                                                            <table class="table table-active table-sm">
+                                                                <thead>
+                                                                    <tr>
+                                                                        <th>Stage Name</th>
+                                                                        <th>Description</th>
+                                                                        <th>Status</th>
+                                                                        <th>Hold Reason</th>
+                                                                        <th>Hold Date</th>
+                                                                        <th>Start Date</th>
+                                                                        <th>Completion Date</th>
+                                                                        <th></th>
+                                                                    </tr>
+                                                                </thead>
+                                                                <tbody>
+                                                                    @foreach (var stage in Model.Item3.Where(s => s.DashID == dash.DashID))
+                                                                    {
+                                                                        <tr>
+                                                                            <td>@stage.StageName</td>
+                                                                            <td>@stage.Description</td>
+                                                                            @if (stage.StatusID == 1)
+                                                                            {
+                                                                                <td>Pending.</td>
+                                                                            }
+                                                                            else if (stage.StatusID == 2)
+                                                                            {
+                                                                                <td>Active.</td>
+                                                                            }
+                                                                            else if (stage.StatusID == 3)
+                                                                            {
+                                                                                <td>On Hold.</td>
+                                                                            }
+                                                                            else if (stage.StatusID == 4)
+                                                                            {
+                                                                                <td>Completed.</td>
+                                                                            }
+                                                                            else
+                                                                            {
+                                                                                <td>Undefined.</td>
+                                                                            }
+                                                                            <td>@stage.HoldReason</td>
+                                                                            <td>@stage.HoldDate</td>
+                                                                            <td>@stage.StartDate</td>
+                                                                            <td>@stage.CompletionDate</td>
+                                                                            <td>
+                                                                                @Html.ActionLink("Edit", "UpdateStage", "Stage", new { stageID = stage.StageID }, null)
+                                                                                @if (stage.StatusID == 3)
+                                                                                {
+                                                                                    @Html.ActionLink("Release Stage", "ReleaseStage", "Stage", new { dashID = stage.DashID, stageID = stage.StageID }, null)
+                                                                                }
+                                                                                else
+                                                                                {
+                                                                                    @Html.ActionLink("Hold Stage", "HoldStage", "Stage", new { dashID = stage.DashID, stageID = stage.StageID }, null)
+                                                                                }
+                                                                            </td>
+                                                                        </tr>
+                                                                    }
+                                                                </tbody>
+                                                            </table>
+                                                        }
+                                                        else
+                                                        {
+                                                            <h2>There is no results.</h2>
+                                                        }
+                                                        @Html.ActionLink("Add New Stage", "CreateStage", "Stage", new { dashID = dash.DashID }, new { @class = "btn btn-dark btn-sm" })
+                                                    </div>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        }
+                        else
+                        {
+                            <h2>There is no results.</h2>
+                        }
+                        @Html.ActionLink("Add New Dash", "CreateDash", "Dash", new { jobID = job.JobID }, new { @class = "btn btn-dark btn-sm" })
+                    </div>
+                </td>
+            </tr>
+        }
+    </table>
+}
+else
+{
+    <h2>There is no results.</h2>
+}
+
+<script>
+    $('.collapse').on('show.bs.collapse', function (e) {
+        $(e.target).prev('button').find('.show-text').addClass('d-none');
+        $(e.target).prev('button').find('.hide-text').removeClass('d-none');
+        e.stopPropagation();
+    }).on('hide.bs.collapse', function (e) {
+        $(e.target).prev('button').find('.show-text').removeClass('d-none');
+        $(e.target).prev('button').find('.hide-text').addClass('d-none');
+        e.stopPropagation();
+    });
+</script>

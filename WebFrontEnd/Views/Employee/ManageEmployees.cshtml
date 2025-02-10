@@ -1,0 +1,70 @@
+﻿@model IEnumerable<Model.Employee>
+
+@{
+    ViewBag.Title = "Manage Employees";
+}
+@Html.ActionLink("Back", "Index", "Home", null, new { @class = "btn btn-danger", @style = "display:block;" })
+<br />
+<h2>Manage Employees</h2>
+<br />
+<p>
+    @Html.ActionLink("Create New Employee", "CreateEmployee", null, new { @class = "btn btn-dark" })
+</p>
+<br />
+@if (Model.Count() > 0)
+{
+    <table class="table table-striped">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.FullName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CardNumber)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Enabled)
+            </th>
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.EmployeeID) - @Html.DisplayFor(modelItem => item.FullName)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CardNumber)
+                </td>
+                @if (item.Enabled == true)
+                {
+                    <td>
+                        Enabled.
+                    </td>
+                }
+                else
+                {
+                    <td>
+                        Disabled.
+                    </td>
+                }
+                <td>
+                    @Html.ActionLink("Edit", "UpdateEmployee", new { employeeID = item.EmployeeID })
+                    @if (item.Enabled == true)
+                    {
+                        @Html.ActionLink("Disable", "EnableDisableEmployee", new { employeeID = item.EmployeeID, value = 0 }, new { })
+                    }
+                    else
+                    {
+                        @Html.ActionLink("Enable", "EnableDisableEmployee", new { employeeID = item.EmployeeID, value = 1 }, new { })
+                    }
+                </td>
+            </tr>
+        }
+
+    </table>
+}
+else
+{
+    <h2>There is no results.</h2>
+}

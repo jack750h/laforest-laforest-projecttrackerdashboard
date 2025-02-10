@@ -1,0 +1,36 @@
+﻿@model Model.WorkStage
+
+@{
+    ViewBag.Title = "Hold Stage";
+}
+@Html.ActionLink("Back", "ManageJobs", "Job", null, new { @class = "btn btn-danger", @style = "display:block;" })
+<br />
+<h2>Hold Stage</h2>
+<br />
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(Model => Model.StageID)
+
+    <div class="form-horizontal">
+        <div class="form-group">
+            @Html.LabelFor(model => model.StageID, htmlAttributes: new { @class = "control-label col" })
+            <div class="col">
+                @Html.EditorFor(model => model.StageID, new { htmlAttributes = new { @class = "form-control disabled", @disabled = "disabled" } })
+            </div>
+        </div>
+        <br />
+        <div class="form-group">
+            @Html.LabelFor(model => model.HoldReason, htmlAttributes: new { @class = "control-label col" })
+            <div class="col">
+                @Html.EditorFor(model => model.HoldReason, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+        </div>
+        <br />
+        <div class="form-group">
+            <div class="col">
+                <input type="submit" value="Hold" class="btn btn-success" style="display:block; width:100%;" />
+            </div>
+        </div>
+    </div>
+}
