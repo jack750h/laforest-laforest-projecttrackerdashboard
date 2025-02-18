@@ -22,3 +22,9 @@ C:\Projects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.csproj.Assemb
 C:\Projects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
 C:\Projects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.dll
 C:\Projects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.pdb
+C:\Advatek\advProjects\LaForest\ProjectTrackerDashboard\Model\bin\Debug\Model.dll
+C:\Advatek\advProjects\LaForest\ProjectTrackerDashboard\Model\bin\Debug\Model.pdb
+C:\Advatek\advProjects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.csproj.AssemblyReference.cache
+C:\Advatek\advProjects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.csproj.CoreCompileInputs.cache
+C:\Advatek\advProjects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.dll
+C:\Advatek\advProjects\LaForest\ProjectTrackerDashboard\Model\obj\Debug\Model.pdb

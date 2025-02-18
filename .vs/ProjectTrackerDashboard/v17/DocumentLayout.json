@@ -1,34 +1,10 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\",
+  "WorkspaceRootPath": "C:\\Advatek\\advProjects\\LaForest\\ProjectTrackerDashboard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{11651D81-77DC-47FA-8B5D-96D0367F947A}|WebFrontEnd\\WebFrontEnd.csproj|c:\\projects\\laforest\\projecttrackerdashboard\\webfrontend\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{11651D81-77DC-47FA-8B5D-96D0367F947A}|WebFrontEnd\\WebFrontEnd.csproj|solutionrelative:webfrontend\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8BE7291F-F96C-4770-967F-32027DF13C05}|Repository\\Repository.csproj|c:\\projects\\laforest\\projecttrackerdashboard\\repository\\stagerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BE7291F-F96C-4770-967F-32027DF13C05}|Repository\\Repository.csproj|solutionrelative:repository\\stagerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{051DDDC3-4FAE-4025-83CD-D2E3303DBB2B}|Service\\Service.csproj|c:\\projects\\laforest\\projecttrackerdashboard\\service\\dashservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{051DDDC3-4FAE-4025-83CD-D2E3303DBB2B}|Service\\Service.csproj|solutionrelative:service\\dashservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{051DDDC3-4FAE-4025-83CD-D2E3303DBB2B}|Service\\Service.csproj|c:\\projects\\laforest\\projecttrackerdashboard\\service\\jobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{051DDDC3-4FAE-4025-83CD-D2E3303DBB2B}|Service\\Service.csproj|solutionrelative:service\\jobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{051DDDC3-4FAE-4025-83CD-D2E3303DBB2B}|Service\\Service.csproj|c:\\projects\\laforest\\projecttrackerdashboard\\service\\stageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{051DDDC3-4FAE-4025-83CD-D2E3303DBB2B}|Service\\Service.csproj|solutionrelative:service\\stageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8BE7291F-F96C-4770-967F-32027DF13C05}|Repository\\Repository.csproj|c:\\projects\\laforest\\projecttrackerdashboard\\repository\\jobrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BE7291F-F96C-4770-967F-32027DF13C05}|Repository\\Repository.csproj|solutionrelative:repository\\jobrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8BE7291F-F96C-4770-967F-32027DF13C05}|Repository\\Repository.csproj|c:\\projects\\laforest\\projecttrackerdashboard\\repository\\dashrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8BE7291F-F96C-4770-967F-32027DF13C05}|Repository\\Repository.csproj|solutionrelative:repository\\dashrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{11651D81-77DC-47FA-8B5D-96D0367F947A}|WebFrontEnd\\WebFrontEnd.csproj|c:\\advatek\\advprojects\\laforest\\projecttrackerdashboard\\webfrontend\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{11651D81-77DC-47FA-8B5D-96D0367F947A}|WebFrontEnd\\WebFrontEnd.csproj|solutionrelative:webfrontend\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,97 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "StageService.cs",
-              "DocumentMoniker": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Service\\StageService.cs",
-              "RelativeDocumentMoniker": "Service\\StageService.cs",
-              "ToolTip": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Service\\StageService.cs",
-              "RelativeToolTip": "Service\\StageService.cs",
-              "ViewState": "AQIAABUAAAAAAAAAAAA5wDAAAAAnAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-30T20:40:45.825Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "JobService.cs",
-              "DocumentMoniker": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Service\\JobService.cs",
-              "RelativeDocumentMoniker": "Service\\JobService.cs",
-              "ToolTip": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Service\\JobService.cs",
-              "RelativeToolTip": "Service\\JobService.cs",
-              "ViewState": "AQIAABgAAAAAAAAAAAAowCsAAAAlAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-30T20:40:45.25Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "DashService.cs",
-              "DocumentMoniker": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Service\\DashService.cs",
-              "RelativeDocumentMoniker": "Service\\DashService.cs",
-              "ToolTip": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Service\\DashService.cs",
-              "RelativeToolTip": "Service\\DashService.cs",
-              "ViewState": "AQIAABgAAAAAAAAAAAAowDAAAAAnAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-30T20:40:44.641Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "StageRepo.cs",
-              "DocumentMoniker": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Repository\\StageRepo.cs",
-              "RelativeDocumentMoniker": "Repository\\StageRepo.cs",
-              "ToolTip": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Repository\\StageRepo.cs",
-              "RelativeToolTip": "Repository\\StageRepo.cs",
-              "ViewState": "AQIAAEgAAAAAAAAAAAAiwFgAAAAIAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-30T20:38:09.019Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "JobRepo.cs",
-              "DocumentMoniker": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Repository\\JobRepo.cs",
-              "RelativeDocumentMoniker": "Repository\\JobRepo.cs",
-              "ToolTip": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Repository\\JobRepo.cs",
-              "RelativeToolTip": "Repository\\JobRepo.cs",
-              "ViewState": "AQIAADkAAAAAAAAAAAAiwEgAAAAIAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-30T20:38:08.391Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DashRepo.cs",
-              "DocumentMoniker": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Repository\\DashRepo.cs",
-              "RelativeDocumentMoniker": "Repository\\DashRepo.cs",
-              "ToolTip": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\Repository\\DashRepo.cs",
-              "RelativeToolTip": "Repository\\DashRepo.cs",
-              "ViewState": "AQIAAFIAAAAAAAAAAAAiwFgAAAAIAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-30T20:38:06.666Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DataController.cs",
-              "DocumentMoniker": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\WebFrontEnd\\Controllers\\DataController.cs",
-              "RelativeDocumentMoniker": "WebFrontEnd\\Controllers\\DataController.cs",
-              "ToolTip": "C:\\Projects\\LaForest\\ProjectTrackerDashboard\\WebFrontEnd\\Controllers\\DataController.cs",
-              "RelativeToolTip": "WebFrontEnd\\Controllers\\DataController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAhAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-30T20:37:01.253Z",
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Advatek\\advProjects\\LaForest\\ProjectTrackerDashboard\\WebFrontEnd\\Web.config",
+              "RelativeDocumentMoniker": "WebFrontEnd\\Web.config",
+              "ToolTip": "C:\\Advatek\\advProjects\\LaForest\\ProjectTrackerDashboard\\WebFrontEnd\\Web.config",
+              "RelativeToolTip": "WebFrontEnd\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-02-14T18:48:46.737Z",
               "EditorCaption": ""
             }
           ]
